@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!-- test -->
-    
 <head>
     <meta http-equiv="Content-Security-Policy" content="
   default-src 'self';
@@ -57,44 +55,60 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://syversen.dev",
   "name": "Sondre Syversen",
   "url": "https://syversen.dev",
-  "image": "https://syversen.dev/images/preview.webp",
-  "jobTitle": "Student ( VG2 Information Technology)",
-  "description": "High school student from Norway interested in software development, AI, Arduino, and IT projects.",
+  "image": "https://syversen.dev/images/Profil.webp",
+  "jobTitle": "Software Developer",
+  "description": "Sondre Syversen is a Norwegian developer from Innlandet specializing in software development, cloud administration, DevOps, and IoT.",
+  "nationality": {
+    "@type": "Country",
+    "name": "Norway"
+  },
   "address": {
     "@type": "PostalAddress",
+    "addressRegion": "Innlandet",
     "addressCountry": "NO"
   },
   "sameAs": [
     "https://github.com/sondresyversen",
-    "https://linkedin.com/in/sondre-syversen"
+    "https://www.linkedin.com/in/sondre-syversen/"
+  ],
+  "subjectOf": [
+    {
+      "@type": "Article",
+      "url": "https://www.gjovik.vgs.no/nyheter/framtidsmotet-2026.83827.aspx"
+    },
+    {
+      "@type": "NewsArticle",
+      "url": "https://www.oa.no/sondre-15-har-en-uke-utenom-det-vanlige-det-har-alltid-vart-en-interesse/s/5-35-1934606"
+    },
+    {
+      "@type": "NewsArticle",
+      "url": "https://www.totensblad.no/2023/nyheter/ungdommene-tar-ansvar-og-lager-moteplassen-selv/"
+    }
   ],
   "knowsAbout": [
+    "Software Development",
     "Web Development",
     "HTML",
     "CSS",
     "JavaScript",
+    "Python",
+    "Swift",
     "Microsoft Intune",
     "Microsoft Entra ID",
     "DevOps",
     "CI/CD",
     "GitHub",
     "Windows Autopilot",
-    "Python",
     "Arduino",
     "IoT Systems",
-    "Artificial Intelligence",
-    "Frontend Development",
-    "Adobe XD",
-    "Final Cut Pro",
-    "Video Editing",
-    "Photo Editing",
-    "Premiere Pro",
-    "Adobe Photoshop"
+    "Artificial Intelligence"
   ]
 }
 </script>
+
 
 
     <link rel="preconnect" href="https://challenges.cloudflare.com" />
@@ -119,6 +133,7 @@
             <li><a href="#about" onclick="closeMenu()">About</a></li>
             <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
             <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#articles" onclick="closeMenu()">Articles</a></li>
             <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
         </ul>
     </nav>
@@ -133,7 +148,7 @@
             <div class="roles">
                 <span>IT-student</span>
                 <div class="line"></div>
-                <span>Developer</span>
+                <span>Software developer</span>
                 <div class="line"></div>
                 <span>Problem solver</span>
             </div>
@@ -150,7 +165,7 @@
                     </button>
                 </a>
 
-                <a href="files/CV.pdf">
+                <a href="files/CV.pdf" target="_blank" rel="noopener noreferrer">
                     <button class="secondary">
                         Download CV <i class="lni lni-download-1"></i>
                     </button>
@@ -158,8 +173,8 @@
             </div>
 
             <div class="socials">
-                <a href="https://github.com/sondresyversen"><i class="lni lni-github"></i></a>
-                <a href="https://linkedin.com/in/sondre-syversen"><i class="lni lni-linkedin"></i></a>
+                <a href="https://github.com/sondresyversen" target="_blank" rel="noopener noreferrer"><i class="lni lni-github"></i></a>
+                <a href="https://linkedin.com/in/sondre-syversen" target="_blank" rel="noopener noreferrer"><i class="lni lni-linkedin"></i></a>
                 <a href="mailto:syversen.sondre@outlook.com"><i class="lni lni-envelope-1"></i></a>
                 <a href="#skills"><i class="lni lni-graduation-cap-1"></i></a>
             </div>
@@ -214,14 +229,17 @@
                         solutions that combine technology and design. I am constantly working on new arduino projects,
                         which I find really
                         fun. Here I work on the entire process, from idea to
-                        finished product. I have also worked on projects where I have integrated IoT solutions and Wifi. Lately I've been learning about Microsoft Entra ID & Intune, and I use GitHub and CI/CD when developing.
+                        finished product. I have also worked on projects where I have integrated IoT solutions and Wifi.
+                        Lately I've been learning about Microsoft Entra ID & Intune, and I use GitHub and CI/CD when
+                        developing.
                     </p>
                 </div>
 
                 <div class="about-card">
                     <h4>My goals</h4>
                     <p>
-                        I am passionate about technology, and my goal is to specialize in software development and AI with focus on security. My long-term-goal is to be able to study AI and Machine Learning at UiO.
+                        I am passionate about technology, and my goal is to specialize in software development and AI
+                        with focus on security. My long-term-goal is to be able to study AI and Machine Learning at UiO.
                     </p>
                 </div>
 
@@ -283,7 +301,6 @@
 
             <div>
                 <span class="section-tag">
-                    <i class="lni lni-folder"></i>
                     PROJECTS
                 </span>
 
@@ -322,7 +339,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://github.com/sondresyversen/syversen-portfolio">
+                        <a href="https://github.com/sondresyversen/syversen-portfolio" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-github"></i>
                         </a>
                     </div>
@@ -352,9 +369,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://github.com/sondresyversen/syversen-portfolio">
-                            <a href="https://lnkd.in/p/eb5XZkyb"><i class="lni lni-linkedin"></i></a>
-                        </a>
+                            <a href="https://lnkd.in/p/eb5XZkyb" target="_blank" rel="noopener noreferrer"><i class="lni lni-linkedin"></i></a>
                     </div>
 
                 </div>
@@ -381,7 +396,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://github.com/sondresyversen/tkinterimagecarousel">
+                        <a href="https://github.com/sondresyversen/tkinterimagecarousel" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-github"></i>
                         </a>
                     </div>
@@ -413,11 +428,11 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://github.com/sondresyversen/alarmsystem">
+                        <a href="https://github.com/sondresyversen/alarmsystem" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-github"></i>
                         </a>
 
-                        <a href="https://youtube.com/shorts/rqKqNqreE2E">
+                        <a href="https://youtube.com/shorts/rqKqNqreE2E" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-play"></i>
                         </a>
                     </div>
@@ -447,7 +462,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://github.com/sondresyversen/sheetmaster">
+                        <a href="https://github.com/sondresyversen/sheetmaster" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-github"></i>
                         </a>
                     </div>
@@ -477,7 +492,7 @@
 
                     <div class="project-links">
 
-                        <a href="https://github.com/sondresyversen/gjodev">
+                        <a href="https://github.com/sondresyversen/gjodev" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-github"></i>
                         </a>
                     </div>
@@ -505,7 +520,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://youtu.be/sQ2P0nc7iTc">
+                        <a href="https://youtu.be/sQ2P0nc7iTc" target="_blank" rel="noopener noreferrer">
                             <i class="lni lni-play"></i>
                         </a>
                     </div>
@@ -536,7 +551,7 @@
                     </p>
 
                     <div class="project-links">
-                        <a href="https://lnkd.in/p/eb5XZkyb"><i class="lni lni-linkedin"></i></a>
+                        <a href="https://lnkd.in/p/eb5XZkyb" target="_blank" rel="noopener noreferrer"><i class="lni lni-linkedin"></i></a>
                     </div>
 
                 </div>
@@ -551,7 +566,6 @@
         <div class="skills-header">
             <div>
                 <span class="section-tag">
-                    <i class="lni lni-bar-chart"></i>
                     SKILLS
                 </span>
 
@@ -741,6 +755,117 @@
         </div>
 
     </section>
+
+
+    <section id="articles" class="articles-section">
+
+        <div class="articles-header">
+
+            <div>
+                <span class="section-tag">
+                    PRESS
+                </span>
+
+                <h2>Featured articles</h2>
+            </div>
+
+        </div>
+
+        <div class="articles-grid">
+
+            <div class="articles-card">
+
+                <img src="images/article_one.webp" loading="lazy"
+                    alt="Sondre Syversen representing Gjøvik VGS at Framtidsmøtet 2026">
+
+                <div class="project-content">
+
+                    <div class="project-top">
+                        <h3>Framtidsmøtet 2026</h3>
+
+                        <span class="tech-tag blue">
+                            Gjøvik VGS
+                        </span>
+                    </div>
+
+                    <p>
+                        Selected to represent Gjøvik videregående skole at Kronprinsparets Fond's conference
+                        Framtidsmøtet 2026, presenting youth perspectives on quality of life in front of HM King
+                        Haakon, Minister of Children and Families Lene Vågslid, and key decision-makers.
+                    </p>
+
+                    <div class="project-links">
+                        <a href="https://www.gjovik.vgs.no/nyheter/framtidsmotet-2026.83827.aspx" target="_blank" rel="noopener noreferrer">
+                            <i class="lni lni-megaphone-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="articles-card">
+
+                <img src="images/article_two.webp" loading="lazy"
+                    alt="Laptop running VS Code during IT developer internship">
+
+                <div class="project-content">
+
+                    <div class="project-top">
+                        <h3>IT Developer Intern</h3>
+
+                        <span class="tech-tag blue">
+                            Oppland Arbeiderblad
+                        </span>
+                    </div>
+
+                    <p>
+                        Featured in Oppland Arbeiderblad during my 9th-grade work placement week as an IT developer at
+                        Selvklart AS, sharing my early passion for programming, problem-solving, and technology.
+                    </p>
+
+                    <div class="project-links">
+                        <a
+                            href="https://www.oa.no/sondre-15-har-en-uke-utenom-det-vanlige-det-har-alltid-vart-en-interesse/s/5-35-1934606" target="_blank" rel="noopener noreferrer">
+                            <i class="lni lni-megaphone-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="articles-card">
+
+                <img src="images/article_three.webp" loading="lazy"
+                    alt="Illustration of a party with confetti and light">
+
+                <div class="project-content">
+
+                    <div class="project-top">
+                        <h3>Youth Initiative & Events</h3>
+
+                        <span class="tech-tag blue">
+                            Totens Blad
+                        </span>
+                    </div>
+
+                    <p>
+                        Featured in Totens Blad for organizing a youth meeting place and pop-up event with Innsats for
+                        andre to create inclusive social activities for local youth.
+                    </p>
+
+                    <div class="project-links">
+                        <a
+                            href="https://www.totensblad.no/2023/nyheter/ungdommene-tar-ansvar-og-lager-moteplassen-selv/" target="_blank" rel="noopener noreferrer">
+                            <i class="lni lni-megaphone-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
 
     <section id="contact" class="contact-section">
 
